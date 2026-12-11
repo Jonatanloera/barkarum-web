@@ -475,7 +475,7 @@ h4 { font-size: 15px; font-weight: 600; letter-spacing: .18em; text-transform: u
 .nav .nav-demo { padding: 10px 16px; border-radius: 999px; color: #fff; font-weight: 600; letter-spacing: .12em; background: linear-gradient(90deg, var(--magenta), var(--pink) 55%, #8B5CF6); box-shadow: 0 0 20px rgba(240, 0, 192, .4); white-space: nowrap; }
 .nav .nav-demo:hover { color: #fff; box-shadow: 0 0 32px rgba(240, 0, 192, .65); }
 /* Segunda barra en las páginas largas: las secciones de esa página */
-.nav-page { position: absolute; top: 100%; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 22px; height: 42px; padding: 0 var(--gutter); overflow-x: auto; scrollbar-width: none; background: rgba(5, 6, 10, .74); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.nav-page { position: absolute; top: 100%; left: 0; right: 0; display: flex; align-items: center; justify-content: safe center; gap: 22px; height: 42px; padding: 0 var(--gutter); overflow-x: auto; scrollbar-width: none; background: rgba(5, 6, 10, .74); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .nav-page::-webkit-scrollbar { display: none; }
 .nav .nav-page a { flex: none; padding: 6px 0; font-size: 12px; white-space: nowrap; }
 .nav-page-label { flex: none; font: 600 11px/1 var(--display); letter-spacing: .18em; text-transform: uppercase; color: var(--cyan); }

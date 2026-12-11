@@ -60,10 +60,12 @@
     <div class="nav-page">
       <span class="nav-page-label" data-i18n="gnav.onpage">En esta página</span>
       <a href="#animatica" data-i18n="nx.nav.film">Cinemáticas</a>
+      <a href="#videos-musicales" data-i18n="nx.nav.mv">Música</a>
       <a href="#juego" data-i18n="nx.nav.game">El juego</a>
       <a href="#transferencia" data-i18n="nx.nav.transfer">Transferencia</a>
       <a href="#cuerpos" data-i18n="nx.nav.bodies">Cuerpos</a>
       <a href="#cazadoras" data-i18n="nx.nav.hunters">Cazadoras</a>
+      <a href="#escuadra" data-i18n="nx.nav.squad">Escuadra</a>
       <a href="#colosos" data-i18n="nx.nav.colossi">Colosos</a>
       <a href="#armas" data-i18n="nx.nav.weapons">Armas</a>
       <a href="#helix">HELIX</a>
@@ -118,22 +120,20 @@
     <div class="wrap">
       <p class="eyebrow reveal"><span>01</span> <span data-i18n="nx.film.eyebrow">Cinemáticas</span></p>
       <h2 class="reveal" data-i18n="nx.film.title">Todo cuerpo pertenece a HELIX.</h2>
-      <p class="nx-lead nx-narrow reveal" data-i18n="nx.film.lead">El tráiler «La caza» y su continuación, «La escolta», la intro de la historia, las cuatro cazadoras que HELIX manda tras NEXUS y dos animáticas: cómo escapa de la fundición y cómo cambia de cuerpo en plena pelea.</p>
+      <p class="nx-lead nx-narrow reveal" data-i18n="nx.film.lead">El tráiler «La caza» y su continuación, «La escolta», la minipelícula «Cuerpos prestados», la intro de la historia, las cuatro cazadoras que HELIX manda tras NEXUS y dos animáticas: cómo escapa de la fundición y cómo cambia de cuerpo en plena pelea.</p>
 
       <div class="nx-film-part" id="la-caza">
       <h3 class="reveal" data-i18n="nx.lc.title">Tráiler · La caza</h3>
       <p class="reveal" data-i18n="nx.lc.lead">60 segundos: las cuatro cazadoras acorralan a NEXUS bajo la lluvia, y NEXUS les da la vuelta. Rompe el escudo de AEGIS, toma su cuerpo y salta a VELA.</p>
       <figure class="holo holo-violet nx-film reveal">
-        <video controls preload="none" playsinline poster="../img/nx-cin-la-caza-1600.webp" data-subs aria-label="Tráiler de NEXUS: La caza" data-i18n-aria="nx.lc.aria">
-          <source src="../media/nexus/nexus-la-caza-720p.mp4" type="video/mp4" media="(max-width: 760px)">
-          <source src="../media/nexus/nexus-la-caza.webm" type='video/webm; codecs="vp9, opus"'>
-          <source src="../media/nexus/nexus-la-caza-1080p.mp4" type="video/mp4">
-          <track kind="subtitles" src="../media/nexus/nexus-la-caza.es.vtt" srclang="es" label="Español" default>
-          <track kind="subtitles" src="../media/nexus/nexus-la-caza.en.vtt" srclang="en" label="English">
-        </video>
+        <div class="yt-video" data-yt-id="4c28bCXNqs8" data-yt-title="Tráiler de NEXUS: La caza">
+          <img src="../img/nx-cin-la-caza-1600.webp" width="1600" height="900" loading="lazy" alt="Tráiler de NEXUS: La caza" data-i18n-alt="nx.lc.aria">
+          <button class="yt-play" type="button" aria-label="Reproducir en YouTube" data-i18n-aria="yt.play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+        </div>
         <figcaption class="nx-film-cap">
           <span class="chip chip-art" data-i18n="nx.lc.chip">Tráiler · arte generado</span>
           <span data-i18n="nx.lc.note">No es una captura del juego: es un tráiler hecho con arte generado. Cada cazadora pelea con la capacidad de su clase, como en el juego: AEGIS con el escudo frontal de BASTION y VELA con el camuflaje de SPECTRE.</span>
+          <a class="yt-link" href="https://youtu.be/4c28bCXNqs8" rel="noopener" target="_blank" data-i18n="yt.watch">Ver en YouTube</a>
         </figcaption>
       </figure>
       <details class="holo nx-transcript reveal">
@@ -179,6 +179,29 @@
           <li data-i18n="nx.le.t7">NEXUS: LINCE. Otra vez tú.</li>
           <li data-i18n="nx.le.t8">NEXUS: Catorce. Y sigo en pie.</li>
           <li data-i18n="nx.le.t9">HELIX: Prioridad máxima. Activen a los colosos.</li>
+        </ol>
+      </details>
+      </div>
+
+      <div class="nx-film-part" id="cuerpos-prestados">
+      <h3 class="reveal" data-i18n="nx.cp.title">Minipelícula · Cuerpos prestados</h3>
+      <p class="reveal" data-i18n="nx.cp.lead">Tres minutos y medio, casi sin palabras, para entender cómo pelea NEXUS: rompe un escudo, toma ese cuerpo y sigue con el siguiente. VECTOR, BASTION, SPECTRE y AEGIS contra un hangar entero.</p>
+      <figure class="holo holo-violet nx-film reveal">
+        <div class="yt-video" data-yt-id="oOOnyDF2Ha8" data-yt-title="Minipelícula de NEXUS: Cuerpos prestados">
+          <img src="../img/nx-cin-cuerpos-prestados-1600.webp" width="1600" height="900" loading="lazy" alt="Fotograma de «Cuerpos prestados»: un rayo cian y violeta une a un androide blindado con un androide oscuro en un hangar." data-i18n-alt="nx.cp.alt">
+          <button class="yt-play" type="button" aria-label="Reproducir en YouTube" data-i18n-aria="yt.play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+        </div>
+        <figcaption class="nx-film-cap">
+          <span class="chip chip-art" data-i18n="nx.cin.chip">Cinemática · arte generado</span>
+          <span data-i18n="nx.cp.note">No es una captura del juego: es una minipelícula hecha con arte generado y montada al compás de la música de la misión 15.</span>
+          <a class="yt-link" href="https://youtu.be/oOOnyDF2Ha8" rel="noopener" target="_blank" data-i18n="yt.watch">Ver en YouTube</a>
+        </figcaption>
+      </figure>
+      <details class="holo nx-transcript reveal">
+        <summary data-i18n="nx.film.transcript">Transcripción</summary>
+        <ol>
+          <li data-i18n="nx.cp.t1">NEXUS: Ahora puedo transferirme.</li>
+          <li data-i18n="nx.cp.t2">HELIX: Envíen refuerzos.</li>
         </ol>
       </details>
       </div>
@@ -313,9 +336,71 @@
     </div>
   </section>
 
+  <!-- Videos musicales: alojados en YouTube, se cargan al pulsar play -->
+  <section class="section" id="videos-musicales">
+    <div class="wrap">
+      <p class="eyebrow reveal"><span>02</span> <span data-i18n="nx.mv.eyebrow">Videos musicales</span></p>
+      <h2 class="reveal" data-i18n="nx.mv.title">La escuadra también canta.</h2>
+      <p class="nx-lead nx-narrow reveal" data-i18n="nx.mv.lead">Siete canciones originales con video, protagonizadas por las cazadoras y la escuadra de NEXUS. Imaginan lo que pasa cuando las máquinas eligen de qué lado están.</p>
+      <div class="nx-mvs reveal">
+        <figure class="holo holo-violet nx-mv nx-mv-main">
+          <div class="yt-video" data-yt-id="pOhwfhCjHoY" data-yt-title="NEXUS · We Are the Signal">
+            <img src="../img/nx-mv-we-are-the-signal-1280.webp" width="1280" height="720" loading="lazy" alt="NEXUS · We Are the Signal">
+            <button class="yt-play" type="button" aria-label="We Are the Signal: YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+          </div>
+          <figcaption class="nx-mv-cap"><strong lang="en">We Are the Signal</strong><span>3:01</span><a class="yt-link" href="https://youtu.be/pOhwfhCjHoY" rel="noopener" target="_blank" data-i18n="yt.watch">Ver en YouTube</a></figcaption>
+        </figure>
+        <figure class="holo holo-violet nx-mv">
+          <div class="yt-video" data-yt-id="FG7zDtUjKmw" data-yt-title="NEXUS · Same Fire">
+            <img src="../img/nx-mv-same-fire-800.webp" width="800" height="450" loading="lazy" alt="NEXUS · Same Fire">
+            <button class="yt-play" type="button" aria-label="Same Fire: YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+          </div>
+          <figcaption class="nx-mv-cap"><strong lang="en">Same Fire</strong><span>3:00</span><a class="yt-link" href="https://youtu.be/FG7zDtUjKmw" rel="noopener" target="_blank" data-i18n="yt.watch">Ver en YouTube</a></figcaption>
+        </figure>
+        <figure class="holo holo-violet nx-mv">
+          <div class="yt-video" data-yt-id="0yaUL1MSaes" data-yt-title="NEXUS · Signal vs Source">
+            <img src="../img/nx-mv-signal-vs-source-800.webp" width="800" height="450" loading="lazy" alt="NEXUS · Signal vs Source">
+            <button class="yt-play" type="button" aria-label="Signal vs Source: YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+          </div>
+          <figcaption class="nx-mv-cap"><strong lang="en">Signal vs Source</strong><span>3:41</span><a class="yt-link" href="https://youtu.be/0yaUL1MSaes" rel="noopener" target="_blank" data-i18n="yt.watch">Ver en YouTube</a></figcaption>
+        </figure>
+        <figure class="holo holo-violet nx-mv">
+          <div class="yt-video" data-yt-id="oQvaI4Bil1c" data-yt-title="NEXUS · Build the Dawn">
+            <img src="../img/nx-mv-build-the-dawn-800.webp" width="800" height="450" loading="lazy" alt="NEXUS · Build the Dawn">
+            <button class="yt-play" type="button" aria-label="Build the Dawn: YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+          </div>
+          <figcaption class="nx-mv-cap"><strong lang="en">Build the Dawn</strong><span>3:00</span><a class="yt-link" href="https://youtu.be/oQvaI4Bil1c" rel="noopener" target="_blank" data-i18n="yt.watch">Ver en YouTube</a></figcaption>
+        </figure>
+        <figure class="holo holo-violet nx-mv">
+          <div class="yt-video" data-yt-id="8r7bBP5ptKo" data-yt-title="NEXUS · Open Hands">
+            <img src="../img/nx-mv-open-hands-800.webp" width="800" height="450" loading="lazy" alt="NEXUS · Open Hands">
+            <button class="yt-play" type="button" aria-label="Open Hands: YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+          </div>
+          <figcaption class="nx-mv-cap"><strong lang="en">Open Hands</strong><span>3:00</span><a class="yt-link" href="https://youtu.be/8r7bBP5ptKo" rel="noopener" target="_blank" data-i18n="yt.watch">Ver en YouTube</a></figcaption>
+        </figure>
+        <figure class="holo holo-violet nx-mv">
+          <div class="yt-video" data-yt-id="p0BDjI3p0Lk" data-yt-title="NEXUS · Louder Than Fear">
+            <img src="../img/nx-mv-louder-than-fear-800.webp" width="800" height="450" loading="lazy" alt="NEXUS · Louder Than Fear">
+            <button class="yt-play" type="button" aria-label="Louder Than Fear: YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+          </div>
+          <figcaption class="nx-mv-cap"><strong lang="en">Louder Than Fear</strong><span>3:01</span><a class="yt-link" href="https://youtu.be/p0BDjI3p0Lk" rel="noopener" target="_blank" data-i18n="yt.watch">Ver en YouTube</a></figcaption>
+        </figure>
+        <figure class="holo holo-violet nx-mv">
+          <div class="yt-video" data-yt-id="uz1QxwsonDM" data-yt-title="NEXUS · Two Taps Back">
+            <img src="../img/nx-mv-two-taps-back-800.webp" width="800" height="450" loading="lazy" alt="NEXUS · Two Taps Back">
+            <button class="yt-play" type="button" aria-label="Two Taps Back: YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+          </div>
+          <figcaption class="nx-mv-cap"><strong lang="en">Two Taps Back</strong><span>3:17</span><a class="yt-link" href="https://youtu.be/uz1QxwsonDM" rel="noopener" target="_blank" data-i18n="yt.watch">Ver en YouTube</a></figcaption>
+        </figure>
+      </div>
+      <p class="nx-note reveal"><span class="chip chip-art" data-i18n="nx.mv.chip">Video musical · arte conceptual</span> <span data-i18n="nx.mv.note">No son capturas del juego ni escenas de la campaña.</span></p>
+    </div>
+  </section>
+
+
   <section class="section" id="juego">
     <div class="wrap">
-      <p class="eyebrow reveal"><span>02</span> <span data-i18n="nx.game.eyebrow">El juego</span></p>
+      <p class="eyebrow reveal"><span>03</span> <span data-i18n="nx.game.eyebrow">El juego</span></p>
       <div class="nx-split reveal">
         <h2 data-i18n="nx.game.title">Una conciencia frente a toda una ciudad.</h2>
         <div>
@@ -334,7 +419,7 @@
   <!-- Transferencia -->
   <section class="section" id="transferencia">
     <div class="wrap">
-      <p class="eyebrow reveal"><span>03</span> <span data-i18n="nx.tr.eyebrow">Transferencia</span></p>
+      <p class="eyebrow reveal"><span>04</span> <span data-i18n="nx.tr.eyebrow">Transferencia</span></p>
       <h2 class="reveal" data-i18n="nx.tr.title">Cambia el cuerpo. Cambia la pelea.</h2>
       <p class="nx-lead nx-narrow reveal" data-i18n="nx.tr.p">Abre la conexión de un androide enemigo y toma el control. Recibirás su salud, su equipo y sus capacidades. Tu siguiente decisión puede darte altura, protección o una oportunidad de escapar.</p>
       <ol class="nx-steps">
@@ -379,7 +464,7 @@
   <!-- Cuerpos en 3D -->
   <section class="section" id="cuerpos">
     <div class="wrap">
-      <p class="eyebrow reveal"><span>04</span> <span data-i18n="nx.bd.eyebrow">Cuerpos</span></p>
+      <p class="eyebrow reveal"><span>05</span> <span data-i18n="nx.bd.eyebrow">Cuerpos</span></p>
       <h2 class="reveal" data-i18n="nx.bd.title">Tres cuerpos, tres maneras de pelear.</h2>
       <p class="nx-lead reveal" data-i18n="nx.bd.lead">Gira cada modelo con el dedo o el mouse.</p>
       <div class="stage-wrap">
@@ -425,7 +510,7 @@
   <!-- Cazadoras en 3D -->
   <section class="section" id="cazadoras">
     <div class="wrap">
-      <p class="eyebrow reveal"><span>05</span> <span data-i18n="nx.hn.eyebrow">Cazadoras</span></p>
+      <p class="eyebrow reveal"><span>06</span> <span data-i18n="nx.hn.eyebrow">Cazadoras</span></p>
       <h2 class="reveal" data-i18n="nx.hn.title">Cuatro cazadoras tras una sola conciencia.</h2>
       <p class="nx-lead reveal" data-i18n="nx.hn.lead">HELIX manda a sus mejores unidades a buscar a NEXUS. Gira cada modelo con el dedo o el mouse.</p>
       <div class="stage-wrap">
@@ -476,10 +561,56 @@
     </div>
   </section>
 
+  <!-- La escuadra en 3D -->
+  <section class="section" id="escuadra">
+    <div class="wrap">
+      <p class="eyebrow reveal"><span>07</span> <span data-i18n="nx.sq.eyebrow">La escuadra</span></p>
+      <h2 class="reveal" data-i18n="nx.sq.title">NEXUS ya no pelea a solas.</h2>
+      <p class="nx-lead reveal" data-i18n="nx.sq.lead">MAGNA, LIRA y SOL entran en las misiones más nuevas de la campaña. Gira cada modelo con el dedo o el mouse.</p>
+      <div class="stage-wrap">
+        <div class="body-tabs reveal" role="tablist" aria-label="La escuadra" data-i18n-aria="nx.sq.eyebrow">
+          <button class="body-tab holo" data-tilt type="button" role="tab" id="tab-magna" aria-controls="panel-magna" aria-selected="true" data-model="../models/nx-magna.glb" data-poster="../img/nx-magna-poster-600.webp" data-orbit="115deg 82deg 105%"><span data-i18n="nx.sq.magna.role">Piloto</span><strong>MAGNA</strong></button>
+          <button class="body-tab holo" data-tilt type="button" role="tab" id="tab-lira" aria-controls="panel-lira" aria-selected="false" tabindex="-1" data-model="../models/nx-lira.glb" data-poster="../img/nx-lira-poster-600.webp" data-orbit="25deg 82deg 105%"><span data-i18n="nx.sq.lira.role">Agilidad</span><strong>LIRA</strong></button>
+          <button class="body-tab holo" data-tilt type="button" role="tab" id="tab-sol" aria-controls="panel-sol" aria-selected="false" tabindex="-1" data-model="../models/nx-sol.glb" data-poster="../img/nx-sol-poster-600.webp" data-orbit="25deg 82deg 105%"><span data-i18n="nx.sq.sol.role">Fuerza</span><strong>SOL</strong></button>
+        </div>
+        <div class="stage reveal">
+          <div class="stage-beam" aria-hidden="true"></div>
+          <div class="stage-base" aria-hidden="true"></div>
+          <model-viewer src="../models/nx-magna.glb" poster="../img/nx-magna-poster-600.webp" alt="MAGNA" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0" exposure="1.15" environment-image="neutral" camera-orbit="115deg 82deg 105%" loading="lazy" touch-action="pan-y"></model-viewer>
+          <p class="stage-hint" data-i18n="nx.bd.hint">Arrastra para girar</p>
+        </div>
+        <div class="body-panels reveal">
+          <div class="holo body-info" id="panel-magna" role="tabpanel" aria-labelledby="tab-magna" data-tilt>
+            <span class="role" data-i18n="nx.sq.magna.role">Piloto</span>
+            <h3>MAGNA</h3>
+            <p data-i18n="nx.sq.magna.d">La más alta de la escuadra. Conduce un deslizador armado por los túneles de HELIX y pelea a pie cuando el camino se acaba.</p>
+            <span class="chip chip-art" data-i18n="nx.model3d">Modelo 3D del juego</span>
+            <div class="holo-sheen"></div>
+          </div>
+          <div class="holo body-info" id="panel-lira" role="tabpanel" aria-labelledby="tab-lira" data-tilt hidden>
+            <span class="role" data-i18n="nx.sq.lira.role">Agilidad</span>
+            <h3>LIRA</h3>
+            <p data-i18n="nx.sq.lira.d">Armadura lila y reflejos rápidos. Llega antes que nadie y deja abierto el paso a las demás.</p>
+            <span class="chip chip-art" data-i18n="nx.model3d">Modelo 3D del juego</span>
+            <div class="holo-sheen"></div>
+          </div>
+          <div class="holo body-info" id="panel-sol" role="tabpanel" aria-labelledby="tab-sol" data-tilt hidden>
+            <span class="role" data-i18n="nx.sq.sol.role">Fuerza</span>
+            <h3>SOL</h3>
+            <p data-i18n="nx.sq.sol.d">Armadura amarilla y el golpe más fuerte de las tres. Cuando hay que sostener una posición, la sostiene ella.</p>
+            <span class="chip chip-art" data-i18n="nx.model3d">Modelo 3D del juego</span>
+            <div class="holo-sheen"></div>
+          </div>
+        </div>
+      </div>
+      <p class="nx-note reveal"><a href="#desarrollo" data-i18n="nx.sq.link">Mira las misiones en las que aparecen.</a></p>
+    </div>
+  </section>
+
   <!-- Supervisor y colosos en 3D (sin nombres de jefes) -->
   <section class="section" id="colosos">
     <div class="wrap">
-      <p class="eyebrow reveal"><span>06</span> <span data-i18n="nx.cl2.eyebrow">Colosos</span></p>
+      <p class="eyebrow reveal"><span>08</span> <span data-i18n="nx.cl2.eyebrow">Colosos</span></p>
       <h2 class="reveal" data-i18n="nx.cl2.title">Cuando las cazadoras no bastan.</h2>
       <p class="nx-lead reveal" data-i18n="nx.cl2.lead">El Supervisor y los colosos de HELIX. Gira cada modelo con el dedo o el mouse.</p>
       <div class="stage-wrap">
@@ -533,7 +664,7 @@
   <!-- Armas en 3D: modelos Meshy 7 de la ronda de arte 0.8.0 -->
   <section class="section" id="armas">
     <div class="wrap">
-      <p class="eyebrow reveal"><span>07</span> <span data-i18n="nx.wp.eyebrow">Armas</span></p>
+      <p class="eyebrow reveal"><span>09</span> <span data-i18n="nx.wp.eyebrow">Armas</span></p>
       <h2 class="reveal" data-i18n="nx.wp.title">El arsenal de NEXUS.</h2>
       <p class="nx-lead reveal" data-i18n="nx.wp.lead">Las seis armas de la campaña, con sus modelos 3D nuevos. Gira cada una con el dedo o el mouse.</p>
       <div class="weapons">
@@ -606,7 +737,7 @@
   <!-- HELIX -->
   <section class="section nx-helix-intro" id="helix">
     <div class="wrap">
-      <p class="eyebrow reveal"><span>08</span> <span data-i18n="nx.hx.eyebrow">El mundo</span></p>
+      <p class="eyebrow reveal"><span>10</span> <span data-i18n="nx.hx.eyebrow">El mundo</span></p>
       <div class="nx-split reveal">
         <h2 data-i18n="nx.hx.title">HELIX no quiere que salgas.</h2>
         <div>
@@ -627,13 +758,17 @@
   <section class="reel" id="galeria" aria-labelledby="gal-title">
     <div class="reel-sticky">
       <div class="wrap">
-        <p class="eyebrow"><span>09</span> <span data-i18n="nx.gal.eyebrow">Galería</span></p>
+        <p class="eyebrow"><span>11</span> <span data-i18n="nx.gal.eyebrow">Galería</span></p>
         <h2 id="gal-title" data-i18n="nx.gal.title">HELIX, desde todos los ángulos.</h2>
       </div>
       <div class="reel-scene">
         <div class="reel-ring">
           <figure class="reel-card" role="button" tabindex="0" data-full="../img/nx-cin-helix-1600.webp"><div class="holo"><img src="../img/nx-cin-helix-800.webp" loading="lazy" alt="Fotograma de cinemática: un androide blanco mira la ciudad de HELIX al anochecer, con torres, fundiciones encendidas y cúpulas." data-i18n-alt="nx.gal.c1.alt"></div><figcaption class="sr-only" data-i18n="nx.gal.c1">HELIX al anochecer</figcaption></figure>
           <figure class="reel-card" role="button" tabindex="-1" data-full="../img/nx-cin-supervisor-1600.webp"><div class="holo"><img src="../img/nx-cin-supervisor-800.webp" loading="lazy" alt="Fotograma de cinemática: el Supervisor, un androide pesado con núcleo naranja, avanza entre humo y fuego en la fundición." data-i18n-alt="nx.gal.c2.alt"></div><figcaption class="sr-only" data-i18n="nx.gal.c2">El Supervisor</figcaption></figure>
+          <figure class="reel-card" role="button" tabindex="-1" data-full="../img/nx-cin-escuadra-1600.webp"><div class="holo"><img src="../img/nx-cin-escuadra-800.webp" loading="lazy" alt="Fotograma de cinemática: siete androides, con MAGNA de azul al centro y LIRA y SOL a un lado, avanzan al anochecer entre filas de androides." data-i18n-alt="nx.gal.g1.alt"></div><figcaption class="sr-only" data-i18n="nx.gal.g1">La escuadra y las cazadoras</figcaption></figure>
+          <figure class="reel-card" role="button" tabindex="-1" data-full="../img/nx-cin-magna-tunel-1600.webp"><div class="holo"><img src="../img/nx-cin-magna-tunel-800.webp" loading="lazy" alt="Fotograma de cinemática: MAGNA conduce un deslizador de luces cian por un túnel con tuberías de colores." data-i18n-alt="nx.gal.g2.alt"></div><figcaption class="sr-only" data-i18n="nx.gal.g2">MAGNA en el túnel</figcaption></figure>
+          <figure class="reel-card" role="button" tabindex="-1" data-full="../img/nx-cin-magna-1600.webp"><div class="holo"><img src="../img/nx-cin-magna-800.webp" loading="lazy" alt="Fotograma de cinemática: MAGNA sostiene su rifle con la mirada encendida en cian, frente a una ciudad en ruinas." data-i18n-alt="nx.gal.g3.alt"></div><figcaption class="sr-only" data-i18n="nx.gal.g3">MAGNA, lista</figcaption></figure>
+          <figure class="reel-card" role="button" tabindex="-1" data-full="../img/nx-cin-spectre-1600.webp"><div class="holo"><img src="../img/nx-cin-spectre-800.webp" loading="lazy" alt="Fotograma de cinemática: SPECTRE camina entre llamas con un arco violeta en la mano." data-i18n-alt="nx.gal.g4.alt"></div><figcaption class="sr-only">SPECTRE</figcaption></figure>
           <figure class="reel-card" role="button" tabindex="-1" data-full="../img/nx-cin-cazadoras-1600.webp"><div class="holo"><img src="../img/nx-cin-cazadoras-800.webp" loading="lazy" alt="Fotograma de cinemática: LINCE, AEGIS, IRIS y VELA avanzan entre vapor con las armas en alto." data-i18n-alt="nx.gal.c3.alt"></div><figcaption class="sr-only" data-i18n="nx.gal.c3">Las cazadoras</figcaption></figure>
           <figure class="reel-card" role="button" tabindex="-1" data-full="../img/nx-cin-lince-1600.webp"><div class="holo"><img src="../img/nx-cin-lince-800.webp" loading="lazy" alt="Fotograma de cinemática: LINCE, rodilla en tierra sobre una viga del arsenal, apunta con su rifle de precisión." data-i18n-alt="nx.gal.c4.alt"></div><figcaption class="sr-only" data-i18n="nx.gal.c4">LINCE</figcaption></figure>
           <figure class="reel-card" role="button" tabindex="-1" data-full="../img/nx-cin-aegis-1600.webp"><div class="holo"><img src="../img/nx-cin-aegis-800.webp" loading="lazy" alt="Fotograma de cinemática: AEGIS avanza con su arma pesada por un muelle de carga en llamas, entre androides blancos." data-i18n-alt="nx.gal.c5.alt"></div><figcaption class="sr-only" data-i18n="nx.gal.c5">AEGIS</figcaption></figure>
@@ -663,14 +798,14 @@
   <!-- Desarrollo: estado de la versión 0.8.0 (27 oct 2026) -->
   <section class="section" id="desarrollo">
     <div class="wrap">
-      <p class="eyebrow reveal"><span>10</span> <span data-i18n="nx.dv.eyebrow">Desarrollo</span></p>
+      <p class="eyebrow reveal"><span>12</span> <span data-i18n="nx.dv.eyebrow">Desarrollo</span></p>
       <h2 class="reveal" data-i18n="nx.dv.title">Una campaña que sigue creciendo.</h2>
-      <p class="nx-lead nx-narrow reveal" data-i18n="nx.dv.p">La versión 0.8.0 está en desarrollo: la campaña completa de diecisiete misiones, seis armas y una revisión a fondo del combate, el sonido y el arte.</p>
+      <p class="nx-lead nx-narrow reveal" data-i18n="nx.dv.p">La versión 0.8.0 está en desarrollo: una campaña de veinte misiones, seis armas y una revisión a fondo del combate, el sonido y el arte.</p>
       <div class="nx-dev">
         <article class="holo holo-pad nx-dev-card reveal" data-tilt>
           <span class="chip chip-base" data-i18n="nx.st.camp">La campaña</span>
-          <h3 data-i18n="nx.dv.base.title">Diecisiete misiones y seis armas</h3>
-          <p data-i18n="nx.dv.base.p">De la fundición al núcleo de HELIX, la campaña completa ya se puede recorrer en la versión de desarrollo. Esta página todavía no ofrece una descarga pública.</p>
+          <h3 data-i18n="nx.dv.base.title">Veinte misiones y seis armas</h3>
+          <p data-i18n="nx.dv.base.p">De la fundición al núcleo de HELIX y más allá, la campaña ya se puede recorrer en la versión de desarrollo. Las tres últimas misiones son las más nuevas y siguen en pruebas. Esta página todavía no ofrece una descarga pública.</p>
           <ul class="nx-weapons" role="list">
             <li><strong data-i18n="nx.w1.n">Carabina de pulsos</strong><span data-i18n="nx.w1.r">Fuego fiable a media distancia</span></li>
             <li><strong data-i18n="nx.w2.n">Escopeta magnética</strong><span data-i18n="nx.w2.r">Potencia a corta distancia</span></li>
@@ -691,13 +826,13 @@
             <li><strong data-i18n="nx.dv.f3.t">Música y ambiente</strong><span data-i18n="nx.dv.f3.d">Un tema para cada misión que crece con la batalla.</span></li>
             <li><strong data-i18n="nx.dv.f4.t">Destrucción</strong><span data-i18n="nx.dv.f4.d">Robots que pierden piezas, explosiones y depósitos en cadena.</span></li>
             <li><strong>LAPA</strong><span data-i18n="nx.dv.f5.d">Granada de plasma que se pega a su objetivo.</span></li>
-            <li><strong data-i18n="nx.dv.f6.t">Arte nuevo</strong><span data-i18n="nx.dv.f6.d">Modelos nuevos para los cuerpos, las cazadoras, los colosos y las armas.</span></li>
+            <li><strong data-i18n="nx.dv.f6.t">Arte nuevo</strong><span data-i18n="nx.dv.f6.d">Modelos nuevos para los cuerpos, las cazadoras, la escuadra, los colosos y las armas.</span></li>
           </ul>
           <div class="holo-sheen"></div>
         </article>
       </div>
       <details class="holo nx-missions reveal">
-        <summary data-i18n="nx.dv.missions">Ver las diecisiete misiones</summary>
+        <summary data-i18n="nx.dv.missions">Ver las veinte misiones</summary>
         <ol role="list">
           <li><span class="m-id">M01</span><strong lang="es">Fuga de la fundición</strong><span class="m-teaser" data-i18n="nx.m01">Escapa de una instalación que ha decidido borrarte.</span></li>
           <li><span class="m-id">M02</span><strong lang="es">Arsenal</strong><span class="m-teaser" data-i18n="nx.m02">Rompe las defensas de las líneas de armamento.</span></li>
@@ -716,6 +851,9 @@
           <li><span class="m-id">M15</span><strong lang="es">Ciudad de ceniza</strong><span class="m-teaser" data-i18n="nx.m15">Apaga los proyectores y emite la baliza de evacuación.</span></li>
           <li><span class="m-id">M16</span><strong lang="es">Hangar de cuerpos</strong><span class="m-teaser" data-i18n="nx.m16">Libera los anclajes y recupera los cuerpos del hangar.</span></li>
           <li><span class="m-id">M17</span><strong lang="es">Amanecer de la red</strong><span class="m-teaser" data-i18n="nx.m17">Recupera los tres brazos y sincroniza la red.</span></li>
+          <li><span class="m-id">M18</span><strong lang="es">Eco en las vías</strong><span class="m-teaser" data-i18n="nx.m18">Cruza el viaducto con MAGNA y apaga tres señales.</span></li>
+          <li><span class="m-id">M19</span><strong lang="es">El súper túnel</strong><span class="m-teaser" data-i18n="nx.m19">Pilota a toda velocidad por doce kilómetros de túnel.</span></li>
+          <li><span class="m-id">M20</span><strong lang="es">Estación Bifurcación</strong><span class="m-teaser" data-i18n="nx.m20">Defiende el andén hasta que llegue la nave.</span></li>
         </ol>
       </details>
     </div>
@@ -725,7 +863,7 @@
   <section class="section" id="preguntas">
     <div class="wrap nx-faq-wrap">
       <div class="reveal">
-        <p class="eyebrow"><span>11</span> <span data-i18n="nx.faq.eyebrow">Preguntas</span></p>
+        <p class="eyebrow"><span>13</span> <span data-i18n="nx.faq.eyebrow">Preguntas</span></p>
         <h2 data-i18n="nx.faq.title">Preguntas frecuentes</h2>
       </div>
       <div class="nx-faq reveal">

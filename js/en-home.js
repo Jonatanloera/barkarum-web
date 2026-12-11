@@ -104,6 +104,7 @@ window.BARKARUM_EN = {
     'ost.nx.play': 'Play the NEXUS soundtrack here',
     'ost.bp.play': 'Play the Barkarum Project soundtrack here',
     'ost.now': 'Listen now',
+    'ost.ses.title': 'Sessions to train, focus or stay awake',
     'ost.note': 'Pressing play here loads the YouTube player.',
     'ost.band.title': 'Subscribe and turn on notifications',
     'ost.band.p': 'That way YouTube lets you know about every new track, video and studio update.',
