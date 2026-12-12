@@ -127,3 +127,13 @@ details > summary::-webkit-details-marker { display: none; }
 .nx-mv:not(.nx-mv-main) .yt-play { width: 60px; height: 60px; }
 @media (max-width: 900px) { .nx-mvs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .nx-mvs { grid-template-columns: minmax(0, 1fr); } }
+
+/* Shorts: fila deslizable de videos verticales */
+.nx-shorts { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(170px, 19vw, 230px); gap: clamp(12px, 1.6vw, 18px); margin-top: clamp(22px, 3vw, 34px); padding: 4px 2px 14px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-color: rgba(139, 92, 246, .6) transparent; }
+.nx-short { margin: 0; scroll-snap-align: start; display: flex; flex-direction: column; }
+.nx-short .yt-video { aspect-ratio: 9 / 16; }
+.nx-short .yt-play { width: 54px; height: 54px; }
+.nx-short .yt-play svg { width: 24px; height: 24px; margin-left: 4px; }
+.nx-short-cap { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; padding: 10px 12px 12px; font-size: 13px; color: var(--muted); }
+.nx-short-cap strong { font: 700 14px/1.3 var(--display); color: #fff; }
+.nx-short-cap .yt-link { grid-column: 1 / -1; }
